@@ -24,10 +24,10 @@ Analyse documentaire et analyse d'une transaction réelle sur TestNet4, consult�
 | Partie | Contenu | Responsable |
 | --- | --- | --- |
 | 01 | Introduction et contexte Bitcoin / TestNet4 | El Mehdi Hassani Elmkhayer |
-| 02 | Anatomie de la transaction : entrées, sorties et UTXO | À attribuer |
-| 03 | Frais, mempool et confirmations | À attribuer |
-| 04 | Vérification pas à pas | À attribuer |
-| 05 | Conclusions et limites | À attribuer |
+| 02 | Anatomie de la transaction : entrées, sorties et UTXO | Mohammed Hassani Khallouf |
+| 03 | Frais, mempool et confirmations | Omar Bangra |
+| 04 | Vérification pas à pas | Mohammed Taha Soukikra |
+| 05 | Conclusions et limites | El Mehdi Hassani Elmkhayer et Mohammed Hassani Khallouf |
 
 ## Membres du groupe
 - El Mehdi Hassani Elmkhayer : @mahdiboom18 (créateur du dépôt)
