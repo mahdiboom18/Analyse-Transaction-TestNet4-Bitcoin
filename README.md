@@ -49,4 +49,4 @@ Le travail est réparti entre les membres. Chaque tâche est définie dans une I
 - Documentation GitHub.
 
 ## État du projet
-Dépôt créé. Partie 01 en cours de rédaction. Issues créées pour les 5 parties.
+Les 5 parties du projet sont rédigées et intégrées dans la branche principale. Issues créées pour les 5 parties.
