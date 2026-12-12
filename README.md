@@ -31,7 +31,11 @@ Analyse documentaire et analyse d'une transaction réelle sur TestNet4, consult�
 
 ## Membres du groupe
 - El Mehdi Hassani Elmkhayer : @mahdiboom18 (créateur du dépôt)
-- 4 collaborateurs à ajouter.
+- Mohammed Hassani Khallouf : @khalloufmohammed
+- Mohammed Taha Soukikra
+- Omar Bangra
+
+Enseignant : Abdennacer El Basri
 
 ## Organisation du travail
 Le travail est réparti entre les membres. Chaque tâche est définie dans une Issue GitHub. Chaque contribution est réalisée sur une branche dédiée, puis proposée en Pull Request et relue par un autre membre avant d'être fusionnée dans main.
