@@ -34,6 +34,7 @@ Analyse documentaire et analyse d'une transaction réelle sur TestNet4, consult�
 - Mohammed Hassani Khallouf : @khalloufmohammed
 - Mohammed Taha Soukikra
 - Omar Bangra
+- Ismail Houider : @ismailhouider1-33 — Partie 5 : Conclusions et limites
 
 Enseignant : Abdennacer El Basri
 
